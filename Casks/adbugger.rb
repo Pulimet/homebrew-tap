@@ -1,6 +1,6 @@
 cask "adbugger" do
-  version "1.0.11"
-  sha256 "156d69a3e042312de035a21abe2bdfe7b56463eb75867b15b7ed25c1344f1a6b"
+  version "1.0.12"
+  sha256 "f9d0136bdbdf59571d26f980e1c5440445baa69b5c4c90d094423ec3d81d77e0"
 
   url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}.dmg"
   name "ADBugger"
