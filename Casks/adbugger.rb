@@ -1,8 +1,15 @@
 cask "adbugger" do
-  version "1.0.13"
-  sha256 "d603f28ef322ee72016eb309150c5472c8513268c9fff5eb3f141af34f1c6d24"
+  version "1.2.0"
 
-  url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}.dmg"
+  on_arm do
+    sha256 "3178568bf2558a9ff3bb8214183b8b0d16a11dc457f576c6421d33b4f1c73e85"
+    url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}-arm64.dmg"
+  end
+  on_intel do
+    sha256 "77af52c48ee4664f256e21943c2c2ab07a0e2dc61c0c4b5dc5e530e7d1d756c5"
+    url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}-x64.dmg"
+  end
+
   name "ADBugger"
   desc "Debugging tool for Android developers using real devices and emulators"
   homepage "https://pulimet.github.io/ADBugger/"
