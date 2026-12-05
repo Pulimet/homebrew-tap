@@ -1,12 +1,12 @@
 cask "adbugger" do
-  version "1.2.1"
+  version "1.2.2"
 
   on_arm do
-    sha256 "bd325adc7bb21a1cea31a904f620b95b41c62095ed7f97c6a2a7db3a8a84eadd"
+    sha256 "9d22f60cbc47d5acac215d1707eee0832afc071910549c73666f625fb554c954"
     url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "ea19e716c5268edbae793bc1a016bbb75db96c5dd3304b43aa6b2c480dc32405"
+    sha256 "89a6c2833f7f22d7ca2b0174c25789270c4a5f1c3c676d02355454cfb1fd0915"
     url "https://github.com/Pulimet/ADBugger/releases/download/v#{version}/ADBugger-#{version}-x64.dmg"
   end
 
